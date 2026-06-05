@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+id btnClassificar
+id switchLanterna
+id switchVibracao
+id topBar
+id tvLuminosidade
+id tvProximidade
+layout activity_main
+string app_name
+style Theme.AppA

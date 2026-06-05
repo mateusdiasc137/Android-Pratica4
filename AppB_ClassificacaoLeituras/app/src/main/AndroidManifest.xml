@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppB">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <!-- Permite abrir o App B diretamente pelo Android Studio / launcher -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!--
+                Filtra a Intent implícita disparada pelo App A.
+                A categoria DEFAULT é obrigatória para intents implícitas.
+            -->
+            <intent-filter>
+                <action android:name="com.example.appaleituras.ACTION_CLASSIFICAR" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
